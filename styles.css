@@ -6,15 +6,18 @@ body {
 
 .container-one {
     background-color: #1F2937;
+    padding: 0 150px;
 }
 
 .header {
     display: flex;
+    justify-content: space-between;
 }
 
 .logo {
     font-size: 24px;
     color: #F9FAF8;
+    margin-bottom: 0;
 }
 
 .header-link,
@@ -27,44 +30,109 @@ ul {
     display: flex;
     gap: 10px;
     list-style-type: none;
+    margin-bottom: 0;
 }
 
 a {
     text-decoration: none;
 }
 
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 0;
+}
+
+.hero-text {
+    width: 530px;
+}
+
 .hero-main-text {
     font-size: 48px;
     font-weight: 900;
     color: #F9FAF8;
+    margin-top: 0;
 }
 
 button {
     color: #F9FAF8;
     background-color: #3882F6;
+    padding: 4px 25px;
+    border: 2px solid;
+    border-radius: 6px;
+}
+
+.hero-text button {
+    border-color: #3882F6;
+}
+
+.call-to-action button {
+    align-self: flex-end;
 }
 
 .header-info {
     font-size: 36px;
     font-weight: 900;
     color: #1F2937;
+    text-align: center;
+}
+
+.container-two {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.info {
+    width: 158px;
 }
 
 .container-three {
     background-color: #E5E7EB;
+    padding: 70px;
 }
 
 .quote,
 figcaption {
     font-size: 36px;
-    font-weight: 900;
+    font-weight: 300;
     color: #1F2937;
+    font-style: italic;
+}
+
+figcaption {
+    text-align: right;
+    font-weight: 900;
+    font-size: 30px;
+    margin-right: 63px;
+}
+
+.container-four {
+    display: flex;
+    justify-content: center;
 }
 
 .call-to-action {
     background-color: #3882F6;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+    padding: 40px 90px;
+    border: 5px solid;
+    border-radius: 15px;
+    margin: 100px;
+}
+
+.action-words {
+    margin: 3px;
 }
 
 footer {
     background-color: #1F2937;
+    color: #F9FAF8;
+    padding: 40px;
+    text-align: center;
 }
